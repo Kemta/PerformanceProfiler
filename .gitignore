@@ -1,0 +1,17 @@
+.vs/
+.vscode/
+Debug/
+Release/
+x64/
+x86/
+*.user
+*.suo
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.vsidx
+/path_profiles.txt
+/event_log.txt
+/call_counts.txt
+/timings.txt

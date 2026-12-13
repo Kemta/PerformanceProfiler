@@ -1,0 +1,7 @@
+Path	Frequency
+main calls cube	99
+main calls f1 calls cube	245
+main calls f1 calls square	245
+main calls f2 calls cube	430
+main calls f2 calls square	215
+main calls square	148
