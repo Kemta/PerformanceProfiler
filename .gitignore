@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# Build directories
+Debug/
+Release/
+x64/
+x86/
+
+# Compiled files
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.pch
+*.idb
+
+# Generated output files in project root
+/path_profiles.txt
+/event_log.txt
+/call_counts.txt
+/timings.txt
